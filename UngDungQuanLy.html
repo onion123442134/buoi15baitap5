@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý sản phẩm</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        h2 {
+            margin-top: 20px;
+        }
+        input[type="text"], input[type="number"] {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            margin-right: 5px;
+        }
+        button {
+            padding: 6px 12px;
+            background-color: #0acbf6;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0af6dd;
+        }
+        table {
+            border-collapse: collapse;
+            width: 600px;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .count {
+            color: #f17b26;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+<h2>Thêm sản phẩm mới</h2>
+<input type="text" id="newName" placeholder="Tên sản phẩm">
+<input type="number" id="newPrice" placeholder="Giá">
+<button onclick="addProduct()">Thêm</button>
+
+<h2>Danh sách sản phẩm
+    <span class="count" id="count"></span>
+</h2>
+
+<table>
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Tên sản phẩm</th>
+        <th>Giá</th>
+        <th colspan="2">Hành động</th>
+    </tr>
+    </thead>
+    <tbody id="productList"></tbody>
+</table>
+
+<script src="products.js"></script>
+</body>
+</html>
